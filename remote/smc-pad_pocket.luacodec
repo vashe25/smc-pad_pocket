@@ -1,0 +1,26 @@
+version={1,0,0}
+
+function remote_supported_control_surfaces()
+    local surfaces =
+    {
+        {
+            manufacturer="M-Vave",
+            model="SMC-PAD Pocket",
+            source="smc-pad_pocket.lua",
+            picture="smc-pad_pocket.png",
+
+            in_ports={
+                {description="Master Port IN"},
+                {description="Private Port IN"},
+            },
+
+            out_ports={
+                {description="Private Port OUT"},
+            },
+
+            has_keyboard=true,
+        }
+    }
+
+    return surfaces
+end

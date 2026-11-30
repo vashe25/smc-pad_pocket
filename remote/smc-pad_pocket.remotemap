@@ -1,0 +1,93 @@
+Propellerhead Remote Mapping File
+File Format Version	1.0.0
+
+Control Surface Manufacturer	M-Vave
+Control Surface Model	SMC-PAD Pocket
+
+Map Version	1.0.0
+
+Scope	Propellerheads	Master Keyboard
+Map	Keyboard		Keyboard
+
+Scope	Propellerheads	Reason Document
+Define Group	Keyboard Shortcut Variations	Bank1	Bank2	Bank3	Bank4	Bank5	Bank6	Bank7
+Map	Bank Selector		1			Bank1
+Map	Bank Selector		2			Bank2
+Map	Bank Selector		3			Bank3
+Map	Bank Selector		4			Bank4
+Map	Bank Selector		5			Bank5
+Map	Bank Selector		6			Bank6
+Map	Bank Selector		7			Bank7
+
+Scope	Propellerheads	Redrum Drum Computer
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Groups
+Map	Keyboard	E-2	Selected Drum Toggle Step 1
+Map	Keyboard	F-2	Selected Drum Toggle Step 2
+Map	Keyboard	F#-2	Selected Drum Toggle Step 3
+Map	Keyboard	G-2	Selected Drum Toggle Step 4
+Map	Keyboard	G#-2	Selected Drum Toggle Step 5
+Map	Keyboard	A-2	Selected Drum Toggle Step 6
+Map	Keyboard	A#-2	Selected Drum Toggle Step 7
+Map	Keyboard	B-2	Selected Drum Toggle Step 8
+Map	Keyboard	C-1	Selected Drum Toggle Step 9
+Map	Keyboard	C#-1	Selected Drum Toggle Step 10
+Map	Keyboard	D-1	Selected Drum Toggle Step 11
+Map	Keyboard	D#-1	Selected Drum Toggle Step 12
+Map	Keyboard	E-1	Selected Drum Toggle Step 13
+Map	Keyboard	F-1	Selected Drum Toggle Step 14
+Map	Keyboard	F#-1	Selected Drum Toggle Step 15
+Map	Keyboard	G-1	Selected Drum Toggle Step 16
+
+Scope	Propellerheads	Thor Polysonic Synthesizer
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Groups
+Map	Keyboard	E-2	Pattern Step Gate 1
+Map	Keyboard	F-2	Pattern Step Gate 2
+Map	Keyboard	F#-2	Pattern Step Gate 3
+Map	Keyboard	G-2	Pattern Step Gate 4
+Map	Keyboard	G#-2	Pattern Step Gate 5
+Map	Keyboard	A-2	Pattern Step Gate 6
+Map	Keyboard	A#-2	Pattern Step Gate 7
+Map	Keyboard	B-2	Pattern Step Gate 8
+Map	Keyboard	C-1	Pattern Step Gate 9
+Map	Keyboard	C#-1	Pattern Step Gate 10
+Map	Keyboard	D-1	Pattern Step Gate 11
+Map	Keyboard	D#-1	Pattern Step Gate 12
+Map	Keyboard	E-1	Pattern Step Gate 13
+Map	Keyboard	F-1	Pattern Step Gate 14
+Map	Keyboard	F#-1	Pattern Step Gate 15
+Map	Keyboard	G-1	Pattern Step Gate 16
+
+Scope	Propellerheads	Matrix Pattern Sequencer
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Groups
+Map	Keyboard	E-2	Bank A
+Map	Keyboard	F-2	Bank B
+Map	Keyboard	F#-2	Bank C
+Map	Keyboard	G-2	Bank D
+Map	Keyboard	G#-2	Pattern 5
+Map	Keyboard	A-2	Pattern 6
+Map	Keyboard	A#-2	Pattern 7
+Map	Keyboard	B-2	Pattern 8
+Map	Keyboard	C-1	Pattern 1
+Map	Keyboard	C#-1	Pattern 2
+Map	Keyboard	D-1	Pattern 3
+Map	Keyboard	D#-1	Pattern 4
+Map	Keyboard	E-1	Pattern Enable
+Map	Keyboard	G-1	Run
+
+Scope	Propellerheads	Mixer 14:2
+//	Control Surface Item	Key	Remotable Item	Scale	Mode	Groups
+Map	Keyboard	E-2	Channel 1 Mute
+Map	Keyboard	F-2	Channel 2 Mute
+Map	Keyboard	F#-2	Channel 3 Mute
+Map	Keyboard	G-2	Channel 4 Mute
+Map	Keyboard	G#-2	Channel 5 Mute
+Map	Keyboard	A-2	Channel 6 Mute
+Map	Keyboard	A#-2	Channel 7 Mute
+Map	Keyboard	B-2	Channel 8 Mute
+Map	Keyboard	C-1	Channel 9 Mute
+Map	Keyboard	C#-1	Channel 10 Mute
+Map	Keyboard	D-1	Channel 11 Mute
+Map	Keyboard	D#-1	Channel 12 Mute
+Map	Keyboard	E-1	Channel 13 Mute
+Map	Keyboard	F-1	Channel 14 Mute
+
