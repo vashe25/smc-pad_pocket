@@ -8,7 +8,7 @@ function remote_init(manufacturer, model)
     remote.define_items(items)
 
     local inputs = {
-        {pattern="<100x>? yy zz", name="Keyboard", port=2},
+        {pattern="<100x>? yy zz", name="Keyboard", port=1},
     }
 
     remote.define_auto_inputs(inputs)
@@ -45,7 +45,6 @@ end
 
 
 function remote_deliver_midi(maxbytes, port)
-
     -- Private Port is output port 1
     if port ~= 1 then
         return {}
@@ -123,12 +122,11 @@ function remote_probe(manufacturer, model, prober)
 
                     local result = {
                         in_ports = {
-                            in_index + 1,
-                            in_index
+                            in_index + 1
                         },
 
                         out_ports = {
-                            out_index + 1
+                            out_index
                         }
                     }
 

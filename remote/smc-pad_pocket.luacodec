@@ -11,9 +11,7 @@ function remote_supported_control_surfaces()
 
             in_ports={
                 {description="Master Port IN"},
-                {description="Private Port IN"},
             },
-
             out_ports={
                 {description="Private Port OUT"},
             },
